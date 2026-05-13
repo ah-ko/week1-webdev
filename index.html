@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Tech Product</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Semantic Tag: header -->
+    <header id="main-nav">
+        <div class="container nav-content">
+            <!-- Attribute Example: class -->
+            <div class="logo">Nexus<span>UI</span></div>
+            <nav>
+                <!-- Attribute Example: href -->
+                <a href="#features">Features</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#pricing" class="btn btn-outline">Pricing</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Semantic Tag: main -->
+    <main>
+        <!-- Semantic Tag: section -->
+        <section id="hero">
+            <div class="container hero-content">
+                <h1>Build faster with <span>Nexus.</span></h1>
+                <p>The ultimate framework for modern web architecture. Designed for speed, built for scale, and engineered for the future.</p>
+                <div class="hero-actions">
+                    <a href="#" class="btn btn-primary">Get Started</a>
+                    <a href="#" class="btn btn-secondary">Read Documentation</a>
+                </div>
+            </div>
+            
+            <!-- Generic container: div -->
+            <div class="hero-image-container">
+                <!-- Attribute Example: src and alt -->
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Developer typing code on a laptop" class="hero-img">
+            </div>
+        </section>
+
+        <section id="features" class="container">
+            <h2 class="section-title">Why choose Nexus?</h2>
+            
+            <div class="grid-layout">
+                <!-- Semantic Tag: article (A self-contained thematic block) -->
+                <article class="card">
+                    <div class="icon">🚀</div>
+                    <h3>Lightning Fast</h3>
+                    <p>Optimized DOM rendering to ensure your pages load in milliseconds, not seconds.</p>
+                </article>
+                
+                <article class="card">
+                    <div class="icon">🔒</div>
+                    <h3>Secure by Default</h3>
+                    <p>Built-in protections against common vulnerabilities directly at the architectural level.</p>
+                </article>
+                
+                <article class="card">
+                    <div class="icon">📱</div>
+                    <h3>Fully Responsive</h3>
+                    <p>Fluid grids and flexbox layouts that adapt perfectly to any device size automatically.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Semantic Tag: section (Waitlist with Forms and Lists) -->
+        <section id="waitlist" class="container split-section">
+            <div class="waitlist-content">
+                <h2>Join the Revolution</h2>
+                <!-- Semantic Tag: p -->
+                <p>Nexus is currently in invite-only beta. Join the waitlist today to get early access to our platform.</p>
+                
+                <h3>What you get:</h3>
+                <!-- Content Tags: ul and li -->
+                <ul>
+                    <li><strong>Early Access:</strong> Be the first to try new features.</li>
+                    <li><strong>Priority Support:</strong> Direct line to our engineering team.</li>
+                    <li><strong>Exclusive Pricing:</strong> Lifetime discount for early adopters.</li>
+                </ul>
+            </div>
+            
+            <div class="waitlist-form-container">
+                <!-- Interactive Tags: form, label, input, button -->
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="john@company.com" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary form-submit">Join Waitlist</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Semantic Tag: footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 NexusUI Corporation. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Twitter</a>
+                <a href="#">GitHub</a>
+                <a href="#">Discord</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
